@@ -32,6 +32,8 @@ interface EmployeeHoursBreakdownProps {
   employees: EmployeeBreakdown[];
   incompleteCount: number;
   canEdit?: boolean;
+  // Shows the "Create Timesheet" button (separate from editing punches)
+  canCreateTimesheet?: boolean;
   // The summary's date range; needed for "Create Timesheet"
   startDate?: Date | null;
   endDate?: Date | null;
@@ -41,6 +43,7 @@ const EmployeeHoursBreakdown: React.FC<EmployeeHoursBreakdownProps> = ({
   employees,
   incompleteCount,
   canEdit = false,
+  canCreateTimesheet = false,
   startDate,
   endDate,
 }) => {
@@ -83,7 +86,7 @@ const EmployeeHoursBreakdown: React.FC<EmployeeHoursBreakdownProps> = ({
               </span>
             </div>
             <div className="flex flex-wrap items-center gap-4 text-right">
-              {canEdit && startDate && endDate && (
+              {canCreateTimesheet && startDate && endDate && (
                 <CreateTimesheetFromPunches employee={emp} startDate={startDate} endDate={endDate} />
               )}
               <div className="flex items-center gap-1.5" title="Paid Hours">

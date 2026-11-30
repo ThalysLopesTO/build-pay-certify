@@ -42,6 +42,8 @@ const DailyHoursSummary: React.FC<DailyHoursSummaryProps> = ({ jobsites }) => {
 
   // Only Admins and Managers can change hours
   const canEdit = ['admin', 'super_admin', 'management'].includes(user.role);
+  // Foremen can also turn the hours into a timesheet (they can't edit punches)
+  const canCreateTimesheet = ['admin', 'super_admin', 'management', 'foreman'].includes(user.role);
   const canExport = EXPORT_ROLES.includes(user.role);
 
   // Fetch employees
@@ -251,6 +253,7 @@ const DailyHoursSummary: React.FC<DailyHoursSummaryProps> = ({ jobsites }) => {
                   employees={breakdownEmployees}
                   incompleteCount={incompleteCount}
                   canEdit={canEdit}
+                  canCreateTimesheet={canCreateTimesheet}
                   startDate={startDate}
                   endDate={endDate}
                 />
