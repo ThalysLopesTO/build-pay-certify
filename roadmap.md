@@ -1,5 +1,5 @@
-# Sending freeze investigation
-
-- [x] Fix quote menu/dialog screen lock and post-send close handling.
-- [x] Protect invoice dialog cleanup and shared email sending from stuck operations.
-- [x] Verify send/close responsiveness on desktop and mobile with isolated sending checks; 8 tests passed. Isabella's signed-in delivery remains unverified because this project's external authentication cannot supply a test session.
+# Roadmap
+- [x] LM Services: reativar Deen, HBF Group, Fabiano - Lolita, William
+- [ ] LM Services: corrigir dados da empresa (aguardando valores reais do cliente)
+- [ ] LM Services: lançar ponto de sábado 28/nov (aguardando quem, jobsite e horários)
+- [x] Histórico de quem muda status de jobsite / dados da empresa
