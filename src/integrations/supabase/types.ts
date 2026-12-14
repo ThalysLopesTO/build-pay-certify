@@ -354,6 +354,7 @@ export type Database = {
       }
       change_history: {
         Row: {
+          action: string | null
           changed_by: string | null
           company_id: string | null
           created_at: string
@@ -365,6 +366,7 @@ export type Database = {
         }
         ComputedFields: never
         Insert: {
+          action?: string | null
           changed_by?: string | null
           company_id?: string | null
           created_at?: string
@@ -375,6 +377,7 @@ export type Database = {
           table_name: string
         }
         Update: {
+          action?: string | null
           changed_by?: string | null
           company_id?: string | null
           created_at?: string
