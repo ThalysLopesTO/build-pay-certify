@@ -1,0 +1,250 @@
+{
+  "company_id": "2e1d103d-d0c3-4ede-92d1-7be02c9d0246",
+  "date_utc": "2026-12-14",
+  "operation": "User-authorized resend of unpaid non-draft invoices with existing branded PDFs and client payment links",
+  "accepted": 30,
+  "inbox_delivery_verified": false,
+  "invoice_records_changed": false,
+  "results": [
+    {
+      "invoice_number": "INV-0122",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d6-a3dc-73b5-a963-9b023ca8d762",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0123",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d6-aa06-79bc-bace-e4205d8ab638",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0124",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d6-b04f-7374-9b6f-f5bd1aed08b2",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0125",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d6-b551-7154-80be-8cc289269a1e",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0126",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d6-ba99-7046-a8a6-bb34bc65abec",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0127",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d6-c068-7314-90a9-6fa8696d89ea",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0128",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d6-c581-7908-8b89-e7a7d5d89ec1",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0129",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d6-cac1-7c1c-9a23-945069d1b210",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0131",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d6-cfed-78e5-928a-e8ee6931c160",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0132",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d6-d50e-7067-91e0-df45da130044",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0135",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d6-da4b-7a5b-b7e1-450077090881",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0136",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d6-df87-7cc3-a087-a0f5c0c4b5a7",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0139",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d6-e544-790e-bb63-c069a3349c4e",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0140",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d6-ea86-7dad-a60a-c5553e0197e8",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0141",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d6-f0b8-7b6e-8d27-82a960c9f90f",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0142",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d6-f6b5-7382-a759-7b8afd9c2a51",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0143",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d6-fcb7-7900-9b9a-cbbdcd43dbd6",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0145",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d7-017a-78fb-bfdb-b1f9bdc8a2ad",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0146",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d7-0664-775b-ad01-3b56335ba79c",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0149",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d7-0b29-76e3-be18-4bf1f2bba20a",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0153",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d7-11a2-7cd2-9200-be979de29131",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0154",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d7-1730-7b40-9d13-1fb19961bbfc",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0155",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d7-1c0a-7276-8b6b-ffc3eddebb87",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0157",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d7-2109-7f27-bccb-669bdecb67f2",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0158",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d7-25ee-727c-b2ee-e069898e03e3",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0159",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d7-2ceb-78b2-b5d4-4cbe9dc5a98c",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0160",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d7-3254-76a7-8ce6-1c41c2c2627e",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0161",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d7-374b-7cdc-97a8-e316f3ad5984",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0162",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d7-3c1f-7b47-b653-c52409f8027a",
+      "error": null
+    },
+    {
+      "invoice_number": "INV-0163",
+      "recipient": "Invoicing@wpmb.ca",
+      "http_status": 200,
+      "status": "accepted",
+      "provider_id": "01a276d7-41f8-7c34-9e1a-4c8dea35281e",
+      "error": null
+    }
+  ]
+}
